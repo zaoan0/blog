@@ -1,9 +1,10 @@
 baseURL = "https://blog.jyzh.org/"
 defaultContentLanguage = "zh"
-languageCode = "zh-CN"
 title = "an zao's Blog"
 theme = "PaperMod"
-paginate = 10
+
+[pagination]
+  pagerSize = 10
 
 enableEmoji = true
 enableRobotsTXT = true
